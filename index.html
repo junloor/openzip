@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gotssl | Store</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #111;
+        }
+
+        /* Header */
+        header {
+            height: 70px;
+            background: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 30px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: -1px;
+        }
+
+        .cart {
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        /* Products */
+        .store {
+            padding: 30px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .product {
+            background: #fff;
+            cursor: pointer;
+            display: block;
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .product-image {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            background: #e8e8e8;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 13px;
+            color: #777;
+            position: relative;
+        }
+
+        .product-image img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .product-name {
+            font-size: 14px;
+        }
+
+        .price {
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* Mobile */
+        @media (max-width: 700px) {
+            header {
+                padding: 0 18px;
+            }
+
+            .store {
+                padding: 18px;
+            }
+
+            .products {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+
+            .product-info {
+                padding: 11px;
+            }
+
+            .product-name,
+            .price {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">OpenZIP</div>
+        <div class="cart">by GotSSL</div>
+    </header>
+
+    <main class="store">
+
+        <div class="products">
+
+            <!-- Change href to set where the box goes -->
+            <a href="eniemgame/item.html" class="product">
+                <div class="product-image">
+                    GAME ICON
+                    <!-- Put your icon file next to this page -->
+                    <img src="icon.png" alt="ENIEM Apocalypse icon" onerror="this.remove()">
+                </div>
+                <div class="product-info">
+                    <span class="product-name">ENIEM Apocalypse</span>
+                    <span class="price">Free / AI slop</span>
+                </div>
+            </a>
+        </div>
+
+    </main>
+
+</body>
+</html>
